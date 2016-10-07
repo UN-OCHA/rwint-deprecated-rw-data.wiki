@@ -10,7 +10,7 @@ Do you want to know more about ReliefWeb reports talking about [Somalia](https:/
 
 As you just saw with countries, you can perform the same analysis with any of the dimensions that appear in the filters. You can check ReliefWeb’s news coverage relating a disaster (ie: [Haiti Earthquake in Jan 2010](https://reliefweb.github.io/rw-trends-v3/?content_type=reports&dimension-disaster=Haiti%3A+Earthquakes+-+Jan+2010&metric=content+published)), the geographical distribution of a certain disaster type (ie: [Epidemic](https://reliefweb.github.io/rw-trends-v3/?content_type=reports&dimension-disaster_type.name=Epidemic&metric=content+published)) or get data about what organizations are most active posting humanitarian news tagged with the topic [Gender](https://reliefweb.github.io/rw-trends-v3/?content_type=reports&dimension-theme=Gender&metric=content+published).
 
-(*) When talking about users we are getting information about sessions. For more information please refer to the [[Metrics and dimensions section|Dashboards,-dimensions-and-metrics#metrics-and-dimensions]].
+(*) When talking about users we are getting information about sessions. For more information please refer to the [[Metrics and dimensions section|Dashboards,-metrics,-dimensions-and-data-sources#metrics-and-dimensions]].
 
 
 ### Looking for my organization’s content readership
