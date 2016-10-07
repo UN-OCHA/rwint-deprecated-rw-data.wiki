@@ -1,4 +1,4 @@
-### Metrics and dimensions. 
+### Metrics and dimensions
 Basically a metric is any type of measure of a certain indicator. For this application, we are using two metrics: number of content published in ReliefWeb and number of Sessions visiting the content in ReliefWeb. In Wikipedia there is a more complete and accurate definition. This is the Google definition for session as used in this tool.
 A dimension is each one of the parameters of characteristics from which we can analyze the metrics. In actual CMS, dimensions could be equivalent to the fields of each content. For more information, please, read this article in the Wikipedia.
 If you want to know more about metrics, dimensions and data warehouse models, we would recommend to read “The Data Warehouse Toolkit” by Ralph Kimball and Margy Ross.
