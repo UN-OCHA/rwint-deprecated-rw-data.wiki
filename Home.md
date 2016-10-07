@@ -8,15 +8,5 @@ If you are a partner of ReliefWeb and want to access ReliefWeb Google Analytics,
 
 Visit the [[Use cases page|use-cases]] to see some of the cool stuff that you can do with this tool.
 
-Important note: The product is yet an Alpha version. There is a limitation in the number of requests that can be done to Google Analytics API and it is possible that at some time of the day, that quota runs out. We are looking to develop a cache system to mitigate this issue. If you want to see the number of sessions and find this issue, please, save the URL and check it again the next day. Sorry for any inconvenience.
+*Important note:* The product is yet an Alpha version. There is a limitation in the number of requests that can be done to Google Analytics API and it is possible that at some time of the day, that quota runs out. We are looking to develop a cache system to mitigate this issue. If you want to see the number of sessions and find this issue, please, save the URL and check it again the next day. Sorry for any inconvenience.
 
-
-## About the data sources
-
-## Known issues
-
-Extracting data from Google Analytics can be slow sometimes. So, please be patient while getting Sessions information. We are working on a cache system to improve the speed.
-
------
-
-(1) When talking about users we are getting information about sessions. For more information please refer to Google’s definition of Session.
