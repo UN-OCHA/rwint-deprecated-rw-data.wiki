@@ -10,4 +10,3 @@ Visit the **[[use cases page|use-cases]]** to see some of the **cool stuff** tha
 
 **Do you have any comments or suggestions? Please [contact us](http://reliefweb.int/contact) and tell us what you found (Select features in the contact form). Also, if you want to share any of the results that you found, we will be more than [happy to hear from you](http://reliefweb.int/contact)! :)**
 
-** If you are a partner of Reliefweb and want to access Reliefweb Google Analytics, please fill in this [form](https://docs.google.com/a/reliefweb.int/forms/d/e/1FAIpQLSe3CjTydCDUXah174ZRNsmenAIRlJn8TUbAFzTgzR6LpYpPSw/viewform) with an authorized Reliefweb email (it should also be a Google account).
