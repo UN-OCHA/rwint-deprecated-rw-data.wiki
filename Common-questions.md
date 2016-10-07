@@ -5,7 +5,7 @@ If you want to see the complete names of the values in the widgets, just tap on 
 
 
 ### When filtering by a country, in the widget showing the countries, there appear a lot of them, what does that mean?
-In ReliefWeb, for some dimensions, such as country, the content is categorized with multiple labels. For example, when there are reports about a certain region, the report is tagged with all the countries of the region. So, when you filter with a country, that widget shows all the countries that are also tagged (and related somehow in consequence) with the one you have chosen in the filter.
+In Reliefweb, for some dimensions, such as country, the content is categorized with multiple labels. For example, when there are reports about a certain region, the report is tagged with all the countries of the region. So, when you filter with a country, that widget shows all the countries that are also tagged (and related somehow in consequence) with the one you have chosen in the filter.
 
 ### Are the widgets showing the total number of reports/jobs/trainings?
 The sum of the values of each widget is not the number of total content. Each value is the number of reports tagged with that label. As a content can have more than one label, that report will be counted multiple times. 
@@ -15,7 +15,7 @@ For example, this report, which is tagged with Turkey, Jordan, Lebanon and Syria
 ### What is the difference between Created date and Visited date?
 There are two dimensions relating to dates. These are Created date and Visited date. 
 
-Created date refers to content. It is the date when a content was first created in ReliefWeb.
+Created date refers to content. It is the date when a content was first created in Reliefweb.
 
 Visited date refers to users and sessions. It is the date which we want to analyze the number of sessions. This metric will only appear if the selected metric is Sessions. 
 
