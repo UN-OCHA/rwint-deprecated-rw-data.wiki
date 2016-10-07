@@ -12,12 +12,12 @@ A [dimension](https://en.wikipedia.org/wiki/Dimension_(data_warehouse)) is each 
 
 If you want to know more about the foundations of metrics, dimensions and data warehouse models, we would recommend to read these two classic books: “The Data Warehouse Toolkit” by Ralph Kimball and Margy Ross and "Building the Data Warehouse" by Bill Inmon.
 
-## Data sources
+### Data sources
 ReliefWeb Data Snapshots gets the data from two data sources: 
 - From Google Analytics through its API, we get the number of Sessions. We get the information aggregated by the dimensions shown in each widget and filtered with the selected values.
 - From ReliefWeb through its API, we get the number of contents published. We aggregate the number of contents by facets (dimensions for our application). For more information about ReliefWeb API, please check [this documentation](http://apidoc.rwlabs.org/).
 
-### Some notes about the displayed Sessions (and Google Analytics API)
+#### Some notes about the displayed Sessions (and Google Analytics API)
 Google Analytics API have some limitations:
 - The data shown about sessions, usually is not for all the visitors of ReliefWeb. Google Analytics usually samples the data so the processing time and storage is lower. For each widget, you can see the size of the sample that Google Analytics is using.
 - The responses of Google Analytics API have a limitation of 1,000 rows. Some of the widgets won't show accurate numbers as the data is gathered from those 1,000 rows. Anyway, it provides a good estimation for trends and analysis.
