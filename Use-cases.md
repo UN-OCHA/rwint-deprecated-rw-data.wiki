@@ -1,4 +1,4 @@
-In this page you can see some use cases of ReliefWeb Data Snapshots with information about how to get that data and useful links to already customized dashboards.
+In this page you can find some use cases for ReliefWeb Data Snapshots with information about how to get that data and useful links to already customized dashboards.
 
 ### Getting data about my frequent searches.
 
