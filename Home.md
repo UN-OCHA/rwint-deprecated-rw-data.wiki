@@ -1,4 +1,4 @@
-# Welcome to the rw trends v3 wiki!
+# Welcome to the RW Data Snapshots documentation!
 
 ReliefWeb is happy to launch the alpha version of the new RW Data Snapshot. With this new tool, data analysts will be able to perform historically (since 1996) and monthly data analysis regarding the content that ReliefWeb has published and how many users (sessions) have visited that content.
 
