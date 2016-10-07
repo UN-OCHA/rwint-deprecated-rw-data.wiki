@@ -6,27 +6,12 @@ ReliefWeb editorial team collects and curates humanitarian information from more
 
 If you are a partner of ReliefWeb and want to access ReliefWeb Google Analytics, please fill in this [form](https://docs.google.com/a/reliefweb.int/forms/d/e/1FAIpQLSe3CjTydCDUXah174ZRNsmenAIRlJn8TUbAFzTgzR6LpYpPSw/viewform) with an authorized ReliefWeb email (it should also be a Google account).
 
-Visit the [[Use cases page|some-use-cases]] to see some of the cool stuff that you can do with this tool.
+Visit the [[Use cases page|use-cases]] to see some of the cool stuff that you can do with this tool.
 
 Important note: The product is yet an Alpha version. There is a limitation in the number of requests that can be done to Google Analytics API and it is possible that at some time of the day, that quota runs out. We are looking to develop a cache system to mitigate this issue. If you want to see the number of sessions and find this issue, please, save the URL and check it again the next day. Sorry for any inconvenience.
 
 
 ## About the data sources
-
-## Navigating through the dashboard
-[EXPLAIN FILTERS, WIDGETS, DIMENSIONS, SESSIONS. HOVER/TAP OVER NAMES and BARS to see %]
-
-### Metrics and dimensions. 
-
-Basically a metric is any type of measure of a certain indicator. For this application, we are using two metrics: number of content published in ReliefWeb and number of Sessions visiting the content in ReliefWeb. In Wikipedia there is a more complete and accurate definition. This is the Google definition for session as used in this tool.
-A dimension is each one of the parameters of characteristics from which we can analyze the metrics. In actual CMS, dimensions could be equivalent to the fields of each content. For more information, please, read this article in the Wikipedia.
-If you want to know more about metrics, dimensions and data warehouse models, we would recommend to read “The Data Warehouse Toolkit” by Ralph Kimball and Margy Ross.
-
-
-### Browsing with your smartphone or tablet? 
-
-The application is ready for displaying in smartphones and tablets.
-If you want to see the complete names of the values in the widgets, just tap on the name and it will display. Also, if you tap on the bars, you will see the percentage of content/sessions that match that value.
 
 ## Known issues
 
