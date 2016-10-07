@@ -17,6 +17,8 @@ Reliefweb Data Snapshots gets the data from two data sources:
 - From Google Analytics through its API, we get the number of Sessions. We get the information aggregated by the dimensions shown in each widget and filtered with the selected values.
 - From Reliefweb through its API, we get the number of contents published. We aggregate the number of contents by facets (dimensions for our application). For more information about Reliefweb API, please check [this documentation](http://apidoc.rwlabs.org/).
 
+If you use Tableau and want to do your own analysis from Reliefweb API, you can use the [ReliefWeb API Web Data Connector for Tableau](https://github.com/reliefweb/acaps-rw-tableau) by ACAPS.
+
 #### Some notes about the displayed Sessions (and Google Analytics API)
 Google Analytics API have some limitations:
 - The data shown about sessions, usually is not for all the visitors of Reliefweb. Google Analytics usually samples the data so the processing time and storage is lower. For each widget, you can see the size of the sample that Google Analytics is using.
