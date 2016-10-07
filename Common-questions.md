@@ -13,12 +13,12 @@ Google Analytics API have some limitations:
 - There is a limitation in the number of requests that can be done to Google Analytics API and it is possible that at some time of the day, that quota runs out. We are looking to develop a cache system to mitigate this issue. If you want to see the number of sessions and find this issue, please, save the URL and check it again the next day.
 - Data for sessions dis-aggregated by dimension is available only since April 2016. That is why this is the April 1st, 2016 is the minimum date you can choose for date visited. The data displayed is based in the tagging of each content, to expose that into Google Analytics, we are using custom dimensions.
 
-## What is the difference between Created date and Visited date?
+### What is the difference between Created date and Visited date?
 There are two dimensions relating to dates. These are Created date and Visited date. 
 Created date refers to content. It is the date when a content was first created in ReliefWeb.
 Visited date refers to users and sessions. It is the date which we want to analyze the number of sessions. This metric will only appear if the selected metric is Sessions. 
 Please, note that by default and when Content published metric is selected, the User Data refers always to the actual month. If we want other month, we should change the metric to Sessions and set the month we want to analyze in Date Visited.
 In this way, we could want to analyze what was the readership of the content created in May during June. For this, just select May in Date Created and June in Date Visited.
 
-## Tip: Comparing number of content and sessions
+### Tip: Comparing number of content and sessions
 You can compare the number of sessions with the number of content published if you open two browser windows and moving each window side to side of the screen. Here are some instructions to do it easily on [Windows](http://lifehacker.com/5828453/move-windows-around-quickly-using-your-keyboard-in-windows-7) and [Mac](https://support.apple.com/en-us/HT204948).  
