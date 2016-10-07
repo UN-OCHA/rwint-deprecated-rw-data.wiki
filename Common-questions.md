@@ -1,3 +1,8 @@
+### Can I use the app with my smartphone or tablet?
+Yes, you can! The application is ready for displaying in smartphones and tablets.
+If you want to see the complete names of the values in the widgets, just tap on the name and it will display. Also, if you tap on the bars, you will see the percentage of content/sessions that match that value.
+
+
 ### When filtering by a country, in the widget showing the countries, there appear a lot of them, what does that mean?
 In ReliefWeb, for some dimensions, such as country, the content is categorized with multiple labels. For example, when there are reports about a certain region, the report is tagged with all the countries of the region. So, when you filter with a country, that widget shows all the countries that are also tagged (and related somehow in consequence) with the one you have chosen in the filter.
 
