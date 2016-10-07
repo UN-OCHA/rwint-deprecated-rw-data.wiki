@@ -12,15 +12,7 @@ The sum of the values of each widget is not the number of total content. Each va
 
 For example, this report, which is tagged with Turkey, Jordan, Lebanon and Syrian Arab Republic, will count +1 in each of those countries’ labels. 
 
-### Some notes about the displayed Sessions (and Google Analytics API)
-Google Analytics API have some limitations:
-- The data shown about sessions, usually is not for all the visitors of ReliefWeb. Google Analytics usually samples the data so the processing time and storage is lower. For each widget, you can see the size of the sample that Google Analytics is using.
-- The responses of Google Analytics API have a limitation of 1,000 rows. Some of the widgets won't show accurate numbers as the data is gathered from those 1,000 rows. Anyway, it provides a good estimation for trends and analysis.
-- There is a limitation in the number of concurrent queries per user (10 exactly). This means that sometimes, if you are looking for sessions, some widgets can show an error messages about concurrent requests. If this is the case, please, refresh the browser.
-- There is a limitation in the number of requests that can be done to Google Analytics API and it is possible that at some time of the day, that quota runs out. We are looking to develop a cache system to mitigate this issue. If you want to see the number of sessions and find this issue, please, save the URL and check it again the next day.
-- Data for sessions dis-aggregated by dimension is available only since April 2016. That is why this is the April 1st, 2016 is the minimum date you can choose for date visited. The data displayed is based in the tagging of each content, to expose that into Google Analytics, we are using custom dimensions.
-
-### What is the difference between Created date and Visited date?
+ ### What is the difference between Created date and Visited date?
 There are two dimensions relating to dates. These are Created date and Visited date. 
 
 Created date refers to content. It is the date when a content was first created in ReliefWeb.
