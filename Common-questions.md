@@ -12,7 +12,7 @@ The sum of the values of each widget is not the number of total content. Each va
 
 For example, this report, which is tagged with Turkey, Jordan, Lebanon and Syrian Arab Republic, will count +1 in each of those countries’ labels. 
 
- ### What is the difference between Created date and Visited date?
+### What is the difference between Created date and Visited date?
 There are two dimensions relating to dates. These are Created date and Visited date. 
 
 Created date refers to content. It is the date when a content was first created in ReliefWeb.
