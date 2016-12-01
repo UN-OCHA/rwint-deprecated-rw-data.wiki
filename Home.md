@@ -6,7 +6,5 @@ Reliefweb editorial team collects and curates humanitarian information from more
 
 Visit the **[[use cases page|use-cases]]** to see some of the **cool stuff** that you can do with this tool!
 
-*Important note:* The product is yet an Alpha version. There is a limitation in the number of requests that can be done to Google Analytics API and it is possible that at some time of the day, that quota runs out. We are looking to develop a cache system to mitigate this issue. If you want to see the number of sessions and find this issue, please, save the URL and check it again the next day. Sorry for any inconvenience.
-
 **Do you have any comments or suggestions? Please [contact us](http://reliefweb.int/contact) and tell us what you found (Select features in the contact form). Also, if you want to share any of the results that you found, we will be more than [happy to hear from you](http://reliefweb.int/contact)! :)**
 
