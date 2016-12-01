@@ -2,7 +2,7 @@
 
 Reliefweb is happy to launch the alpha version of the new Reliefweb Data Snapshots (aka Reliefweb Trends v3). This new tool will enable data analysts to gather historical and monthly data analysis on content ReliefWeb has published since 1996, including the number of visiting users (sessions).
 
-Reliefweb editorial team collects and curates humanitarian information from more than 4,000 verified sources, including reports, job announcements, and training opportunities. With Reliefweb Data Snapshots, we are now making public the data that we have gathered about the content published and the users accessing Reliefweb. Reliefweb Data Snapshots also provides historical data about published Jobs and Training.
+Reliefweb editorial team collects and curates humanitarian information from more than 4,000 verified sources, including reports, job announcements, and training opportunities. With Reliefweb Data Snapshots, we are now making public the data that we have gathered about the content published and the users accessing Reliefweb. Reliefweb Data Snapshots also provides historical data on published Jobs and Training.
 
 Visit the **[[use cases page|use-cases]]** to see some of the **cool stuff** that you can do with this tool!
 
