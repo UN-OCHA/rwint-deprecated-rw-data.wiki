@@ -1,4 +1,4 @@
-# Welcome to the Reliefweb Data Snapshots wiki!
+# Welcome to Reliefweb Data Snapshots help pages!
 
 Reliefweb is happy to launch the alpha version of the new Reliefweb Data Snapshots (aka Reliefweb Trends v3). This new tool will enable data analysts to gather historical and monthly data analysis on content ReliefWeb has published since 1996, including the number of visiting users (sessions).
 
